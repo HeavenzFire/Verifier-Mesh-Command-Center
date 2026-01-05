@@ -1,0 +1,5 @@
+{
+  "name": "Verifier Mesh Command Center",
+  "description": "A high-fidelity interface for the Child Safety Mesh, providing real-time visualization of ALICE, LUMOS, ECHO, and NEXUS components, integrated with an AI-driven Advocate Briefing system.",
+  "requestFramePermissions": []
+}
